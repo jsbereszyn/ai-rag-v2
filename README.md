@@ -1,0 +1,13 @@
+1. 安装所需环境: pip install -r requirements.txt
+
+2. 启动web server: python app.py
+
+
+3. 客户端使用 postman 请求
+post http://localhost:8080/rag
+body json
+```
+{
+    "question": "英格兰联赛比分多少及谁进球几个了，用中文回答"
+}
+```
